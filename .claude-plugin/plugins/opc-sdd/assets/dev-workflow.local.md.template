@@ -1,0 +1,31 @@
+---
+project_name: {{PROJECT_NAME}}
+project_type: {{PROJECT_TYPE}}           # react-ts | vue-ts | svelte-ts | node-ts | other
+issue_source: {{ISSUE_SOURCE}}            # github | gitlab | local
+review_target: {{REVIEW_TARGET}}          # github-pr | gitlab-mr | local-diff
+typecheck_cmd: "{{TYPECHECK_CMD}}"        # /sdd:verify Phase 4；留空则跳过
+lint_cmd: "{{LINT_CMD}}"                  # /sdd:verify Phase 5；留空则跳过
+test_cmd: "{{TEST_CMD}}"                  # /sdd:verify Phase 6；留空要求人工自测确认
+github_repo: "{{GITHUB_REPO}}"            # issue_source=github 时必填：owner/repo
+gitlab_project: "{{GITLAB_PROJECT}}"      # issue_source=gitlab 时必填
+gitlab_host: "{{GITLAB_HOST}}"            # issue_source=gitlab 时可填，默认 gitlab.com
+playground_enabled: {{PLAYGROUND_ENABLED}}  # auto | always | never
+---
+
+# 项目 SDD 配置
+
+本文件由 `/sdd:init` 生成，可手动修改。
+
+## 字段说明
+
+- `project_type`：决定 `/sdd:exec` 加载哪份内置 guideline；当前仅 `react-ts` 有内置，其余请在 `docs/tech-rule/` 自行补充
+- `issue_source` / `review_target`：决定 `/sdd:plan` 取 issue 和 `/cr` 回写评论的 adapter
+- `typecheck_cmd` / `lint_cmd` / `test_cmd`：`/sdd:verify` 依次执行的命令，留空自动跳过
+- `playground_enabled`：
+  - `auto`：按 `/sdd:plan` 复杂度分流（S 跳过 / L 启用 / M 询问）
+  - `always`：强制启用，每次迭代生成 `5-test-design.md` + `6-test-tasks.md`
+  - `never`：强制跳过，永不生成 5/6 文件
+
+## 修改后需要重启 Claude Code 吗？
+
+不需要。所有 SDD skill 每次运行时都会重新读取本文件。

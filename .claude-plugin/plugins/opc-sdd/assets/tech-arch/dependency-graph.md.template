@@ -1,0 +1,22 @@
+---
+title: 依赖关系
+tags: [architecture, dependency]
+summary: {{ONE_LINE_SUMMARY}}
+created: {{TODAY}}
+updated: {{TODAY}}
+status: active
+---
+
+# 依赖关系
+
+## 包/模块依赖图
+
+{{DEPENDENCY_GRAPH}}
+
+## 依赖方向铁律
+
+{{DEPENDENCY_RULES}}
+
+## 外部依赖组织
+
+{{EXTERNAL_DEPENDENCIES}}

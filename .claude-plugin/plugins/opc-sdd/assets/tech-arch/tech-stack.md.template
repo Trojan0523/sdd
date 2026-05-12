@@ -1,0 +1,28 @@
+---
+title: 技术栈清单
+tags: [tech-stack, dependencies]
+summary: {{ONE_LINE_SUMMARY}}
+created: {{TODAY}}
+updated: {{TODAY}}
+status: active
+---
+
+# 技术栈清单
+
+## 运行时与构建工具
+
+{{RUNTIME_AND_BUILD_TOOLS}}
+
+## 框架
+
+{{FRAMEWORK_LIST}}
+
+## 核心依赖
+
+{{CORE_DEPENDENCIES}}
+
+## 开发工具链
+
+{{DEV_TOOLCHAIN}}
+
+> 版本号以 `package.json` 为准，本文件不列具体版本。

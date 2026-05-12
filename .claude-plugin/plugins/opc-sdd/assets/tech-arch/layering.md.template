@@ -1,0 +1,32 @@
+---
+title: 分层架构
+tags: [architecture, layering]
+summary: {{ONE_LINE_SUMMARY}}
+created: {{TODAY}}
+updated: {{TODAY}}
+status: active
+---
+
+# 分层架构
+
+## 分层概览
+
+{{LAYER_OVERVIEW}}
+
+## 各层职责
+
+### 视图层
+
+{{VIEW_LAYER}}
+
+### 状态层
+
+{{STATE_LAYER}}
+
+### 数据层
+
+{{DATA_LAYER}}
+
+## 分层铁律
+
+{{LAYERING_RULES}}

@@ -1,0 +1,5 @@
+{
+  "name": "opc-sdd",
+  "version": "0.1.0",
+  "description": "SDD（Spec-Driven Development）前端工作流：/sdd:init/plan/exec/verify/commit/distill/garden + /cr 旁路，支持 github / gitlab / local 三种 issue 来源。"
+}

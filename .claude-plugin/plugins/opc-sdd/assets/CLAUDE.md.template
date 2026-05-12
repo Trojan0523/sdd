@@ -1,0 +1,47 @@
+# {{PROJECT_NAME}}
+
+## 项目简介
+
+{{ONE_LINE_DESCRIPTION}}
+
+## 协作原则
+
+1. **目标不清先停下**：不确定要做什么时，先问清楚再写代码
+2. **追根因不打补丁**：发现 bug 先找根因，不要用分支补丁绕过
+3. **输出只说重点**：每轮回复聚焦在"变更了什么 / 下一步做什么"，不要复述已知信息
+
+## SDD 工作原则
+
+本项目使用 SDD（Spec-Driven Development）工作流：
+
+- **代码前先落文档**：新需求必须先跑 `/sdd:plan <issue>` 产出 `plans/<ISSUE-ID>/` 规格目录
+- **反哺优先**：`plans/<ISSUE-ID>/3-exec-design.md` 的「参考历史知识」章节必须在实现中正面处理
+- **验证门禁强制**：提交前必须跑 `/sdd:verify`，通过 git 检查 + 代码审查 + 类型检查 + lint + 测试
+
+完整命令：
+
+```
+/sdd:init     # 一次性：初始化 docs/ 骨架（本项目已跑）
+/sdd:plan     # 开工前：产出迭代规格
+/sdd:exec     # 分批开发 + 批次验证
+/sdd:verify   # 门禁 + 三层复盘
+/sdd:commit   # 语义化提交 + 收尾检查
+/sdd:distill  # 按需：蒸馏 insights 到 docs/tech-*
+/sdd:garden   # 按需：文档健康度维护
+/cr           # 旁路：代码审查
+```
+
+## 高频命令
+
+{{HIGH_FREQ_COMMANDS_FROM_PACKAGE_JSON}}
+
+## 编码硬红线
+
+通用铁律：
+
+- 禁用 `any`，用 `unknown` + 断言收窄
+- 副作用必 cleanup（`useEffect` 返回函数、订阅必 unsubscribe）
+- 不直接修改传入对象，返回新对象
+- 网络请求必处理 error 分支
+
+项目特定规则索引：`docs/tech-rule-overview.md`

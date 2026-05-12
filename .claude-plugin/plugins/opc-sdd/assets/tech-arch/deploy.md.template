@@ -1,0 +1,26 @@
+---
+title: 部署结构
+tags: [deploy, release]
+summary: {{ONE_LINE_SUMMARY}}
+created: {{TODAY}}
+updated: {{TODAY}}
+status: active
+---
+
+# 部署结构
+
+## 构建产物
+
+{{BUILD_OUTPUT}}
+
+## 部署目标
+
+{{DEPLOY_TARGET}}
+
+## 发布流程
+
+{{RELEASE_FLOW}}
+
+## 环境区分
+
+{{ENVIRONMENTS}}

@@ -1,0 +1,22 @@
+---
+title: 项目类型
+tags: [project-type]
+summary: {{ONE_LINE_SUMMARY}}
+created: {{TODAY}}
+updated: {{TODAY}}
+status: active
+---
+
+# 项目类型
+
+## 类型
+
+{{PROJECT_TYPE_DESCRIPTION}}
+
+## 交付形态
+
+{{DELIVERY_FORM}}
+
+## 目标运行环境
+
+{{TARGET_RUNTIME}}

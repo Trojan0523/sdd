@@ -1,0 +1,11 @@
+{
+  "name": "opc-sdd-marketplace",
+  "version": "0.1.0",
+  "description": "Open-source Spec-Driven Development workflow for frontend projects, based on Claude Code plugins.",
+  "plugins": [
+    {
+      "name": "opc-sdd",
+      "source": "./.claude-plugin/plugins/opc-sdd"
+    }
+  ]
+}
